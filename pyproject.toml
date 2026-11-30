@@ -1,0 +1,15 @@
+[project]
+name = "arabic-cnn-handrwritten-recognition"
+version = "0.1.0"
+description = "A simple Arabic CNN handwritten recognition application using gradio and torch."
+readme = "README.md"
+authors = [{ name = "BAHLAOUI Ahmed", email = "AhmedBahlaoui@outlook.com" }]
+requires-python = ">=3.14"
+dependencies = ["gradio>=6.32.0", "torch>=2.15.0", "torchvision>=0.29.2"]
+
+[project.scripts]
+arabic-cnn-handrwritten-recognition = "arabic_cnn_handrwritten_recognition:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
